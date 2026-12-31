@@ -138,4 +138,4 @@ El repositorio incluye un pipeline declarativo básico con tres etapas:
 
 ## Autor
 
-**Miguel Ángel Muñoz Chugden** — Ingeniería de Sistemas, Universidad Nacional de Cajamarca
+**Miguel Ángel Muñoz Chugden**
